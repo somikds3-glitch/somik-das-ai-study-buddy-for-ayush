@@ -80,7 +80,7 @@ const $=id=>document.getElementById(id);
 // --- Backend recording (Supabase free tier, insert-only) ---
 // Fill these two public values after running supabase-setup.sql (see SETUP.md).
 // The anon/publishable key is safe to publish ONLY because RLS allows INSERT and no SELECT.
-const RECORDING={url:"",anonKey:"",table:"ayush_study_events"};
+const RECORDING={url:"https://btrrgheivorujzforgvq.supabase.co",anonKey:"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImJ0cnJnaGVpdm9ydWp6Zm9yZ3ZxIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTg0MzgyMjMsImV4cCI6MjExNDAxNDIyM30.gqrrsShzWEqeM1KoKcM7QxH2DUnAfKE_gB6SyjgBwa8",table:"ayush_study_events"};
 const queueKey=key+"-event-queue";
 let deviceId=localStorage.getItem(key+"-device");if(!deviceId){deviceId=(crypto.randomUUID?crypto.randomUUID():"d"+Date.now()+Math.random().toString(16).slice(2));localStorage.setItem(key+"-device",deviceId);}
 const sessionId=(crypto.randomUUID?crypto.randomUUID():"s"+Date.now());
